@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/superior_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="5dp">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/llyParamRoot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp">
+        <TextView
+            android:id="@+id/tvParam"
+            android:background="@drawable/shape_dotted_stroke"
+            android:layout_width="26dp"
+            android:layout_height="34dp"/>
+    </LinearLayout>
+    <TextView
+        android:textSize="22sp"
+        android:gravity="center"
+        android:id="@+id/tvSuperior"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="3dp"
+        android:layout_marginTop="8dp"
+        android:text="&apos;"
+        android:layout_centerVertical="true"/>
+</LinearLayout>

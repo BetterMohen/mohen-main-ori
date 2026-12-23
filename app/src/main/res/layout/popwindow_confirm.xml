@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/grey"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/iv_shot_cancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="5dp"
+        android:src="@drawable/shot_cancel"/>
+    <ImageView
+        android:id="@+id/iv_shot_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="5dp"
+        android:src="@drawable/shot_back"
+        android:layout_toRightOf="@+id/iv_shot_cancel"/>
+    <ImageView
+        android:id="@+id/iv_shot_ok"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="5dp"
+        android:src="@drawable/shot_ok"
+        android:layout_toRightOf="@+id/iv_shot_back"/>
+    <ImageView
+        android:id="@+id/iv_shot_gallery"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/shot_gallery"
+        android:layout_toRightOf="@+id/iv_shot_ok"/>
+</RelativeLayout>

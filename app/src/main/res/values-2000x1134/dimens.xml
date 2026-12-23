@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="new_login_info_layout_margin_left">185dp</dimen>
+    <dimen name="new_login_info_layout_margin_top">61dp</dimen>
+</resources>

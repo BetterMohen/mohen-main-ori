@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.composition.CompositionFrameLayout
+        android:id="@+id/myCompositionFrameLayout"
+        android:background="#ffffff"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="all"/>
+    <com.mohen.edu.main.composition.CompositionOperation
+        android:id="@+id/myCompositionOperation"
+        android:layout_width="@dimen/composition_operate_width"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/composition_operate_margin_left"
+        android:layout_alignParentLeft="true"
+        android:layout_centerVertical="true"/>
+</RelativeLayout>

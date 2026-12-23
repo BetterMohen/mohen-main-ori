@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.view.XListView
+        android:id="@+id/xlistview_fragment_info"
+        android:paddingLeft="@dimen/information_list_area_margin_left"
+        android:paddingRight="@dimen/information_list_area_margin_right"
+        android:scrollbars="none"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="1dp"
+        android:layout_marginBottom="@dimen/information_list_area_margin_bottom"
+        android:listSelector="@color/transparent"
+        android:divider="@null"
+        android:dividerHeight="@dimen/information_list_area_devide_height"/>
+</LinearLayout>

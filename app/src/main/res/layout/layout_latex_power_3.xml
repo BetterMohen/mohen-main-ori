@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:id="@+id/llyPowerRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="1dp">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/llyMultiplier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp">
+        <TextView
+            android:id="@+id/tvMultiplierNone"
+            android:background="@drawable/shape_dotted_stroke"
+            android:layout_width="14dp"
+            android:layout_height="15dp"/>
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@+id/llyPower"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="1dp"
+        android:layout_marginTop="1dp"
+        android:layout_toRightOf="@+id/llyMultiplier">
+        <TextView
+            android:id="@+id/tvPowerNone"
+            android:background="@drawable/shape_dotted_stroke"
+            android:layout_width="6dp"
+            android:layout_height="8dp"/>
+    </LinearLayout>
+</LinearLayout>

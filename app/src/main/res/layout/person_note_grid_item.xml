@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/person_note_grid_width"
+    android:layout_height="@dimen/person_note_grid_height">
+    <RelativeLayout
+        android:id="@+id/course_background"
+        android:layout_width="@dimen/person_note_grid_width"
+        android:layout_height="@dimen/person_note_grid_width">
+        <TextView
+            android:textColor="#6268ff"
+            android:id="@+id/tvPageNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/person_note_grid_number_margin_left"
+            android:layout_marginBottom="@dimen/person_note_grid_number_margin_bottom"
+            android:layout_alignParentBottom="true"/>
+        <ProgressBar
+            android:id="@+id/loadingProgress"
+            android:visibility="gone"
+            android:layout_width="@dimen/person_note_grid_progress_size"
+            android:layout_height="@dimen/person_note_grid_progress_size"
+            android:layout_marginTop="@dimen/person_note_grid_progress_margin_top"
+            android:indeterminate="false"
+            android:indeterminateDrawable="@anim/loading"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+    <TextView
+        android:textSize="@dimen/person_note_grid_course_text_size"
+        android:textColor="#666666"
+        android:id="@+id/tvCourse"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/person_note_grid_course_text_margin_top"
+        android:layout_below="@+id/course_background"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

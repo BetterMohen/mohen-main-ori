@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/test_rect_photo_grid_width"
+    android:layout_height="@dimen/test_rect_photo_grid_height">
+    <RelativeLayout
+        android:id="@+id/rlImageBackground"
+        android:background="@drawable/answer_photo_background"
+        android:layout_width="@dimen/test_rect_photo_grid_width"
+        android:layout_height="@dimen/test_rect_photo_background_height">
+        <ImageView
+            android:id="@+id/ivImage"
+            android:layout_width="@dimen/test_rect_photo_image_width"
+            android:layout_height="@dimen/test_rect_photo_image_height"
+            android:scaleType="fitXY"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+    <ImageView
+        android:id="@+id/ivDelete"
+        android:layout_width="@dimen/test_rect_photo_image_delete_size"
+        android:layout_height="@dimen/test_rect_photo_image_delete_size"
+        android:src="@drawable/photo_delete_answer"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"/>
+    <ImageView
+        android:id="@+id/ivRePhoto"
+        android:layout_width="@dimen/test_rect_photo_image_rephoto_width"
+        android:layout_height="@dimen/test_rect_photo_image_rephoto_height"
+        android:layout_marginTop="@dimen/test_rect_photo_image_rephoto_margin_top"
+        android:src="@drawable/photo_re_capture"
+        android:layout_below="@+id/rlImageBackground"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

@@ -1,0 +1,174 @@
+package org.mozilla.thirdparty.com.google.android.exoplayer2;
+
+import java.io.IOException;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.source.SampleStream;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.util.Assertions;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.util.MediaClock;
+
+/* JADX INFO: loaded from: classes3.dex */
+public abstract class NoSampleRenderer implements Renderer, RendererCapabilities {
+    private RendererConfiguration configuration;
+    private int index;
+    private int state;
+    private SampleStream stream;
+    private boolean streamIsFinal;
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final RendererCapabilities getCapabilities() {
+        return this;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public MediaClock getMediaClock() {
+        return null;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public long getReadingPositionUs() {
+        return Long.MIN_VALUE;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer, org.mozilla.thirdparty.com.google.android.exoplayer2.RendererCapabilities
+    public final int getTrackType() {
+        return 6;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.PlayerMessage.Target
+    public void handleMessage(int i, Object obj) throws ExoPlaybackException {
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final boolean hasReadStreamToEnd() {
+        return true;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public boolean isEnded() {
+        return true;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public boolean isReady() {
+        return true;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void maybeThrowStreamError() throws IOException {
+    }
+
+    protected void onDisabled() {
+    }
+
+    protected void onEnabled(boolean z) throws ExoPlaybackException {
+    }
+
+    protected void onPositionReset(long j, boolean z) throws ExoPlaybackException {
+    }
+
+    protected void onRendererOffsetChanged(long j) throws ExoPlaybackException {
+    }
+
+    protected void onReset() {
+    }
+
+    protected void onStarted() throws ExoPlaybackException {
+    }
+
+    protected void onStopped() throws ExoPlaybackException {
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.RendererCapabilities
+    public int supportsMixedMimeTypeAdaptation() throws ExoPlaybackException {
+        return 0;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void setIndex(int i) {
+        this.index = i;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final int getState() {
+        return this.state;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void enable(RendererConfiguration rendererConfiguration, Format[] formatArr, SampleStream sampleStream, long j, boolean z, long j2) throws ExoPlaybackException {
+        Assertions.checkState(this.state == 0);
+        this.configuration = rendererConfiguration;
+        this.state = 1;
+        onEnabled(z);
+        replaceStream(formatArr, sampleStream, j2);
+        onPositionReset(j, z);
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void start() throws ExoPlaybackException {
+        Assertions.checkState(this.state == 1);
+        this.state = 2;
+        onStarted();
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void replaceStream(Format[] formatArr, SampleStream sampleStream, long j) throws ExoPlaybackException {
+        Assertions.checkState(!this.streamIsFinal);
+        this.stream = sampleStream;
+        onRendererOffsetChanged(j);
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final SampleStream getStream() {
+        return this.stream;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void setCurrentStreamFinal() {
+        this.streamIsFinal = true;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final boolean isCurrentStreamFinal() {
+        return this.streamIsFinal;
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void resetPosition(long j) throws ExoPlaybackException {
+        this.streamIsFinal = false;
+        onPositionReset(j, false);
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void stop() throws ExoPlaybackException {
+        Assertions.checkState(this.state == 2);
+        this.state = 1;
+        onStopped();
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void disable() {
+        Assertions.checkState(this.state == 1);
+        this.state = 0;
+        this.stream = null;
+        this.streamIsFinal = false;
+        onDisabled();
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.Renderer
+    public final void reset() {
+        Assertions.checkState(this.state == 0);
+        onReset();
+    }
+
+    @Override // org.mozilla.thirdparty.com.google.android.exoplayer2.RendererCapabilities
+    public int supportsFormat(Format format) throws ExoPlaybackException {
+        return RendererCapabilities.create(0);
+    }
+
+    protected final RendererConfiguration getConfiguration() {
+        return this.configuration;
+    }
+
+    protected final int getIndex() {
+        return this.index;
+    }
+}

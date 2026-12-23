@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:descendantFocusability="blocksDescendants"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/same_screen_list_height">
+    <ImageView
+        android:id="@+id/ivMemberIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/same_screen_list_icon_margin_left"
+        android:layout_centerVertical="true"/>
+    <TextView
+        android:textSize="@dimen/same_screen_list_text_size"
+        android:id="@+id/tvMemberName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/same_screen_list_text_margin_left"
+        android:layout_toRightOf="@+id/ivMemberIcon"
+        android:layout_centerVertical="true"/>
+</RelativeLayout>

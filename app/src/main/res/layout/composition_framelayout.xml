@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:contentDescription="composition_layout">
+    <RelativeLayout
+        android:id="@+id/rlLeftScrollBar"
+        android:background="@drawable/scrollbar_background"
+        android:layout_width="@dimen/composition_left_bar_width"
+        android:layout_height="wrap_content"
+        android:contentDescription="left area">
+        <com.mohen.edu.main.view.MyViewGroup
+            android:id="@+id/mvgScrollView"
+            android:layout_width="@dimen/compostion_left_viewgroup_width"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="1dp"/>
+    </RelativeLayout>
+    <com.mohen.edu.main.view.CloseFingerWirte
+        android:id="@+id/cfwComposition"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toRightOf="@+id/rlLeftScrollBar"
+        android:contentDescription="write area">
+        <com.mohen.edu.main.composition.CompositionLayout
+            android:id="@+id/allCompositionBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+        <com.mohen.edu.main.composition.CompositionLayout
+            android:id="@+id/allComposition"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"/>
+    </com.mohen.edu.main.view.CloseFingerWirte>
+</RelativeLayout>

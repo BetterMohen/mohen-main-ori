@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="myinfo_function_new_layout_margin_left">180dp</dimen>
+    <dimen name="myinfo_shutdown_icon_margin_left">787dp</dimen>
+    <dimen name="new_login_info_layout_margin_left">135dp</dimen>
+    <dimen name="new_login_info_layout_margin_top">41dp</dimen>
+</resources>

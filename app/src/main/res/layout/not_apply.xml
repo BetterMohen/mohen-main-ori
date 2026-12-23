@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/iv_not_apply"
+    android:layout_width="@dimen/not_apply_image_size"
+    android:layout_height="@dimen/not_apply_image_size"
+    android:src="@drawable/not_apply_sign"
+    android:contentDescription="@string/main_not_apply_describtion"/>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:id="@+id/rlPersonNoteTop"
+        android:background="@drawable/person_note_part_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/person_note_top_height">
+        <com.mohen.edu.main.view.ShimmerTextView
+            android:textSize="@dimen/person_note_title_text_size"
+            android:textColor="@android:color/white"
+            android:id="@+id/tv_title_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/person_note_title_margin_top"
+            android:text="title name"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+    <GridView
+        android:id="@+id/gv_courses"
+        android:background="#e2fdfd"
+        android:paddingLeft="@dimen/person_note_grid_margin_left_right"
+        android:paddingTop="@dimen/person_note_grid_padding_top"
+        android:paddingRight="@dimen/person_note_grid_margin_left_right"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:verticalSpacing="@dimen/person_note_grid_vertical_space"
+        android:numColumns="5"/>
+</LinearLayout>

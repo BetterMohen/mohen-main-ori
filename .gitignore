@@ -33,3 +33,8 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# jadx export payload: reference repo keeps code only (libs/assets re-extractable from APK)
+app/src/main/lib/
+app/src/main/assets/
+app/src/main/res/**/practice_board_background.png

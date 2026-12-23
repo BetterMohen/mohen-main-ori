@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android" android:oneshot="true">
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_1_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_2_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_3_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_4_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_5_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_6_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_7_eyes"/>
+    <item
+        android:duration="150"
+        android:drawable="@drawable/add_score_8_eyes"/>
+</animation-list>

@@ -1,0 +1,3 @@
+rootProject.name = '墨痕教育智慧课堂'
+
+include 'app'

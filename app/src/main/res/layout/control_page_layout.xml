@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:htext="http://schemas.android.com/apk/res-auto"
+    android:background="#000000"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.view.htextview.HTextView
+        android:textSize="30sp"
+        android:textColor="#fff"
+        android:gravity="center"
+        android:id="@+id/tvHintInfo"
+        android:background="#000"
+        android:clickable="true"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="@dimen/remind_info_margin_top"
+        android:text="当前是平板的禁用时间，请安心学习"
+        android:onClick="onClick"
+        htext:animateType="rainbow"
+        htext:fontAsset="fonts/Lato-Black.ttf"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="30dp"
+        android:layout_marginBottom="30dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true">
+        <ImageView
+            android:id="@+id/btnWifiSetting"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/wifi_settings_icon"/>
+        <ImageView
+            android:id="@+id/btnUpdate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:src="@drawable/categary_update_icon"/>
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tvManager"
+        android:layout_width="300dp"
+        android:layout_height="100dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

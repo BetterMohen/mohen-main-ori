@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.mohen.edu.main.view.QiangdaView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/screen_black_bg"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <Button
+        android:id="@+id/qiangda"
+        android:background="@drawable/qiangda_responder"
+        android:layout_width="@dimen/response_icon_size"
+        android:layout_height="@dimen/response_icon_size"/>
+</com.mohen.edu.main.view.QiangdaView>

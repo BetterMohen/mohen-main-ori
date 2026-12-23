@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:htext="http://schemas.android.com/apk/res-auto"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.view.htextview.HTextView
+        android:textSize="45sp"
+        android:textColor="#fff"
+        android:gravity="center"
+        android:id="@+id/tvRemindText"
+        android:background="#000"
+        android:clickable="true"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="@dimen/remind_info_margin_top"
+        android:text="What is design?"
+        android:onClick="onClick"
+        htext:animateType="rainbow"
+        htext:fontAsset="fonts/Lato-Black.ttf"/>
+    <RelativeLayout
+        android:id="@+id/rlMeKnownArea"
+        android:background="@drawable/remind_user_protect_eyes_operation_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="100dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true">
+        <TextView
+            android:textSize="30sp"
+            android:textColor="@drawable/remind_user_protect_eyes_text_background"
+            android:id="@+id/tvMeKnowText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="朕知道了"/>
+    </RelativeLayout>
+</RelativeLayout>

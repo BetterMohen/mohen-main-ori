@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/ivAppIcon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:scaleType="fitCenter"/>
+    <TextView
+        android:textSize="12sp"
+        android:textColor="#ffffff"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/tvAppName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="App"
+        android:maxLines="1"/>
+</LinearLayout>

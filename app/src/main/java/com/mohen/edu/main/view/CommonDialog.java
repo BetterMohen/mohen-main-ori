@@ -1,0 +1,229 @@
+package com.mohen.edu.main.view;
+
+import android.app.Dialog;
+import android.content.Context;
+import android.graphics.Color;
+import android.os.Bundle;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.Button;
+import android.widget.EditText;
+import android.widget.ImageView;
+import android.widget.TextView;
+import com.mohen.edu.main.R;
+import com.mohen.edu.main.util.ProtectedEyesUtils;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class CommonDialog extends Dialog {
+    public static final int SHOW_EDITTEXT = 1;
+    public static final int SHOW_MESSAGE = 0;
+    private View columnLineView;
+    private EditText etInput;
+    private ImageView imageIv;
+    private int imageResId;
+    private boolean isSingle;
+    private Context mContext;
+    private String message;
+    private TextView messageTv;
+    private String negtive;
+    private Button negtiveBn;
+    public OnClickBottomListener onClickBottomListener;
+    private String positive;
+    private Button positiveBn;
+    private View sperate;
+    private String title;
+    private TextView titleTv;
+    private int type;
+
+    public interface OnClickBottomListener {
+        void onNegtiveClick();
+
+        void onPositiveClick();
+    }
+
+    public CommonDialog(Context context, int i) {
+        super(context, R.style.CustomDialog);
+        this.imageResId = -1;
+        this.isSingle = false;
+        this.mContext = context;
+        this.type = i;
+    }
+
+    @Override // android.app.Dialog
+    protected void onCreate(Bundle bundle) {
+        super.onCreate(bundle);
+        setContentView(R.layout.common_dialog_layout);
+        setCanceledOnTouchOutside(false);
+        initView();
+        refreshView();
+        initEvent();
+    }
+
+    private void initEvent() {
+        this.positiveBn.setOnClickListener(new View.OnClickListener() { // from class: com.mohen.edu.main.view.CommonDialog.1
+            @Override // android.view.View.OnClickListener
+            public void onClick(View view) {
+                if (CommonDialog.this.onClickBottomListener != null) {
+                    CommonDialog.this.onClickBottomListener.onPositiveClick();
+                }
+            }
+        });
+        this.negtiveBn.setOnClickListener(new View.OnClickListener() { // from class: com.mohen.edu.main.view.CommonDialog.2
+            @Override // android.view.View.OnClickListener
+            public void onClick(View view) {
+                if (CommonDialog.this.onClickBottomListener != null) {
+                    CommonDialog.this.onClickBottomListener.onNegtiveClick();
+                }
+            }
+        });
+    }
+
+    private void refreshView() {
+        if (!TextUtils.isEmpty(this.title)) {
+            this.titleTv.setText(this.title);
+            this.titleTv.setVisibility(0);
+        } else {
+            this.titleTv.setVisibility(8);
+        }
+        if (!TextUtils.isEmpty(this.message)) {
+            this.messageTv.setText(this.message);
+        }
+        if (!TextUtils.isEmpty(this.positive)) {
+            this.positiveBn.setText(this.positive);
+        } else {
+            this.positiveBn.setText("确定");
+        }
+        if (!TextUtils.isEmpty(this.negtive)) {
+            this.negtiveBn.setText(this.negtive);
+        } else {
+            this.negtiveBn.setText("取消");
+        }
+        int i = this.imageResId;
+        if (i != -1) {
+            this.imageIv.setImageResource(i);
+            this.imageIv.setVisibility(0);
+        } else {
+            this.imageIv.setVisibility(8);
+        }
+        if (this.isSingle) {
+            this.columnLineView.setVisibility(8);
+            this.negtiveBn.setVisibility(8);
+        } else {
+            this.negtiveBn.setVisibility(0);
+            this.columnLineView.setVisibility(0);
+        }
+    }
+
+    @Override // android.app.Dialog
+    public void show() {
+        super.show();
+        refreshView();
+    }
+
+    private void initView() {
+        this.negtiveBn = (Button) findViewById(R.id.negtive);
+        this.positiveBn = (Button) findViewById(R.id.positive);
+        this.titleTv = (TextView) findViewById(R.id.title);
+        this.messageTv = (TextView) findViewById(R.id.message);
+        this.etInput = (EditText) findViewById(R.id.etInput);
+        this.imageIv = (ImageView) findViewById(R.id.image);
+        this.columnLineView = findViewById(R.id.column_line);
+        this.sperate = findViewById(R.id.sperate);
+        int i = this.type;
+        if (i == 0) {
+            this.etInput.setVisibility(8);
+            this.messageTv.setVisibility(0);
+        } else if (i == 1) {
+            this.etInput.setVisibility(0);
+            this.messageTv.setVisibility(8);
+        }
+        if (ProtectedEyesUtils.getUIMode() == 0) {
+            this.sperate.setBackgroundColor(Color.parseColor("#33b5e5"));
+            this.messageTv.setTextColor(-16777216);
+            this.positiveBn.setTextColor(-16777216);
+            this.negtiveBn.setTextColor(-16777216);
+            return;
+        }
+        if (ProtectedEyesUtils.getUIMode() == 1) {
+            this.sperate.setBackgroundColor(Color.parseColor("#E4E4E4"));
+            this.titleTv.setTextColor(Color.parseColor("#6f6f6f"));
+            this.positiveBn.setTextColor(Color.parseColor("#999999"));
+            this.negtiveBn.setTextColor(Color.parseColor("#999999"));
+        }
+    }
+
+    public CommonDialog setOnClickBottomListener(OnClickBottomListener onClickBottomListener) {
+        this.onClickBottomListener = onClickBottomListener;
+        return this;
+    }
+
+    public String getMessage() {
+        return this.message;
+    }
+
+    public CommonDialog setMessage(String str) {
+        this.message = str;
+        return this;
+    }
+
+    public String getTitle() {
+        return this.title;
+    }
+
+    public CommonDialog setTitle(String str) {
+        this.title = str;
+        return this;
+    }
+
+    public String getPositive() {
+        return this.positive;
+    }
+
+    public CommonDialog setPositive(String str) {
+        this.positive = str;
+        return this;
+    }
+
+    public String getNegtive() {
+        return this.negtive;
+    }
+
+    public CommonDialog setNegtive(String str) {
+        this.negtive = str;
+        return this;
+    }
+
+    public int getImageResId() {
+        return this.imageResId;
+    }
+
+    public boolean isSingle() {
+        return this.isSingle;
+    }
+
+    public CommonDialog setSingle(boolean z) {
+        this.isSingle = z;
+        return this;
+    }
+
+    public CommonDialog setImageResId(int i) {
+        this.imageResId = i;
+        return this;
+    }
+
+    public String getInput() {
+        return this.etInput.getText().toString();
+    }
+
+    public void setEditTextInput(String str) {
+        this.etInput.setText(str);
+    }
+
+    public EditText getEtInput() {
+        return this.etInput;
+    }
+
+    public void setEtInput(EditText editText) {
+        this.etInput = editText;
+    }
+}

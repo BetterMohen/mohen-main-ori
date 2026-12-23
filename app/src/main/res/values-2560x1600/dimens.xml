@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="composition_create_dialog_cancel_icon_margin_left">360dp</dimen>
+    <dimen name="composition_create_dialog_cancel_margin_left">6dp</dimen>
+    <dimen name="composition_create_dialog_cancel_margin_top">45dp</dimen>
+    <dimen name="composition_create_dialog_edit_margin_top">112dp</dimen>
+    <dimen name="composition_create_dialog_ok_margin_left">192dp</dimen>
+    <dimen name="composition_create_dialog_ok_margin_top">45dp</dimen>
+    <dimen name="composition_left_bar_width">60px</dimen>
+    <dimen name="composition_part_background_width">919dp</dimen>
+    <dimen name="launcher_person_info_height">226dp</dimen>
+    <dimen name="launcher_person_info_width">261dp</dimen>
+    <dimen name="launcher_person_photo_area_width">261dp</dimen>
+    <dimen name="login_range_switch_margin_right">15dp</dimen>
+    <dimen name="myinfo_function_new_layout_margin_left">252dp</dimen>
+    <dimen name="myinfo_shutdown_icon_margin_left">855dp</dimen>
+    <dimen name="new_login_info_layout_margin_left">135dp</dimen>
+    <dimen name="new_login_info_layout_margin_top">41dp</dimen>
+    <dimen name="person_note_delete_dialog_icon_height">33dp</dimen>
+    <dimen name="person_note_delete_dialog_icon_width">150dp</dimen>
+    <dimen name="person_note_delete_dialog_width">300dp</dimen>
+    <dimen name="person_note_dialog_cancel_height">42dp</dimen>
+    <dimen name="person_note_dialog_cancel_width">188dp</dimen>
+    <dimen name="submit_photo_gridview_item_width">208dp</dimen>
+    <dimen name="submit_photo_item_margin_left">7dp</dimen>
+    <dimen name="submit_photo_item_margin_right">0dp</dimen>
+    <dimen name="test_keyboard_key_back_width">275dp</dimen>
+    <dimen name="test_keyboard_key_judge_width">202dp</dimen>
+    <dimen name="test_keyboard_key_width">130dp</dimen>
+</resources>

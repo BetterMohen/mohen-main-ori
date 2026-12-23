@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.view.CustomWebView
+        android:id="@+id/wvHandCorrectLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <RelativeLayout
+        android:id="@+id/rlLoadingProgress"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true">
+        <ProgressBar
+            android:id="@+id/pbProgressBar"
+            android:layout_width="@dimen/achievement_score_progress_size"
+            android:layout_height="@dimen/achievement_score_progress_size"
+            android:indeterminate="false"
+            android:indeterminateDrawable="@anim/loading"
+            android:layout_centerHorizontal="true"/>
+        <TextView
+            android:textSize="18sp"
+            android:textColor="@color/blue"
+            android:id="@+id/tvProgressHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="正在加载墨痕手写批改系统页面，请稍后..."
+            android:layout_below="@+id/pbProgressBar"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bottom_titile_text_size">12sp</dimen>
+    <dimen name="choice_item_size">60dp</dimen>
+    <dimen name="icon_size">48dp</dimen>
+    <dimen name="practice_icon_margin">15dp</dimen>
+    <dimen name="practice_main_title_size">22sp</dimen>
+    <dimen name="practice_score_info_top_big_text_size">16sp</dimen>
+    <dimen name="practice_score_info_top_height">96dp</dimen>
+    <dimen name="practice_score_info_top_message_margin_top">5dp</dimen>
+    <dimen name="practice_score_info_top_small_text_size">10sp</dimen>
+    <dimen name="practice_score_listview_detail_small">8sp</dimen>
+    <dimen name="practice_score_listview_title_text_size">10sp</dimen>
+</resources>

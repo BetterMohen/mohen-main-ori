@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/llCalendarPopWindowAll"
+    android:background="@drawable/calendar_pop_window_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.mohen.edu.main.cal.ViewPagerOfCardCalendar
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/calendarCard"
+        android:paddingLeft="@dimen/calendar_background_margin_left_right"
+        android:paddingRight="@dimen/calendar_background_margin_left_right"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

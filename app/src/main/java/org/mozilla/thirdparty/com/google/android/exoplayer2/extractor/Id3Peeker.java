@@ -1,0 +1,42 @@
+package org.mozilla.thirdparty.com.google.android.exoplayer2.extractor;
+
+import java.io.EOFException;
+import java.io.IOException;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.metadata.Metadata;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.metadata.id3.Id3Decoder;
+import org.mozilla.thirdparty.com.google.android.exoplayer2.util.ParsableByteArray;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class Id3Peeker {
+    private final ParsableByteArray scratch = new ParsableByteArray(10);
+
+    public Metadata peekId3Data(ExtractorInput extractorInput, Id3Decoder.FramePredicate framePredicate) throws InterruptedException, IOException {
+        Metadata metadataDecode = null;
+        int i = 0;
+        while (true) {
+            try {
+                extractorInput.peekFully(this.scratch.data, 0, 10);
+                this.scratch.setPosition(0);
+                if (this.scratch.readUnsignedInt24() != 4801587) {
+                    break;
+                }
+                this.scratch.skipBytes(3);
+                int synchSafeInt = this.scratch.readSynchSafeInt();
+                int i2 = synchSafeInt + 10;
+                if (metadataDecode == null) {
+                    byte[] bArr = new byte[i2];
+                    System.arraycopy(this.scratch.data, 0, bArr, 0, 10);
+                    extractorInput.peekFully(bArr, 10, synchSafeInt);
+                    metadataDecode = new Id3Decoder(framePredicate).decode(bArr, i2);
+                } else {
+                    extractorInput.advancePeekPosition(synchSafeInt);
+                }
+                i += i2;
+            } catch (EOFException unused) {
+            }
+        }
+        extractorInput.resetPeekPosition();
+        extractorInput.advancePeekPosition(i);
+        return metadataDecode;
+    }
+}

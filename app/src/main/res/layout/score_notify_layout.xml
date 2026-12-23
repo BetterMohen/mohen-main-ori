@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/score_layout_width"
+    android:layout_height="@dimen/score_layout_height">
+    <ImageView
+        android:id="@+id/ivScoreNotifyAnim"
+        android:layout_width="@dimen/score_icon_width"
+        android:layout_height="@dimen/score_icon_height"
+        android:src="@drawable/score_notify_icon_1"/>
+    <TextView
+        android:textSize="@dimen/score_detail_text_size"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/tvScoreDetail"
+        android:layout_width="@dimen/score_detail_width"
+        android:layout_height="@dimen/score_detail_height"
+        android:layout_marginTop="@dimen/score_detail_margin_top"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:textSize="@dimen/score_object_text_size"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/tvScoreObject"
+        android:layout_width="@dimen/score_object_width"
+        android:layout_height="@dimen/score_object_height"
+        android:layout_marginTop="@dimen/score_object_margin_top"
+        android:layout_centerHorizontal="true"/>
+</RelativeLayout>

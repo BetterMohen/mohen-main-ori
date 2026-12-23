@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="add_score_list">
+        <item>认真听讲</item>
+        <item>积极发言</item>
+        <item>坐姿端正</item>
+        <item>乐于助人</item>
+        <item>按时完成作业</item>
+        <item>老师小助手</item>
+        <item>卫生小卫士</item>
+    </array>
+    <array name="composition_book_cover">
+        <item>@drawable/composition_book_one</item>
+        <item>@drawable/composition_book_two</item>
+        <item>@drawable/composition_book_three</item>
+        <item>@drawable/composition_book_four</item>
+        <item>@drawable/composition_book_five</item>
+        <item>@drawable/composition_book_six</item>
+    </array>
+    <array name="composition_book_cover_eyes">
+        <item>@drawable/composition_book_one_eyes</item>
+        <item>@drawable/composition_book_two_eyes</item>
+        <item>@drawable/composition_book_three_eyes</item>
+        <item>@drawable/composition_book_four_eyes</item>
+        <item>@drawable/composition_book_five_eyes</item>
+        <item>@drawable/composition_book_six_eyes</item>
+    </array>
+    <array name="composition_title_shapes">
+        <item>@drawable/composition_title_shape_blue</item>
+        <item>@drawable/composition_title_shape_green</item>
+        <item>@drawable/composition_title_shape_orange</item>
+        <item>@drawable/composition_title_shape_yellow</item>
+    </array>
+    <array name="composition_title_shapes_eyes">
+        <item>@drawable/composition_title_shape_grey</item>
+        <item>@drawable/composition_title_shape_grey</item>
+        <item>@drawable/composition_title_shape_grey</item>
+        <item>@drawable/composition_title_shape_grey</item>
+    </array>
+    <array name="course_array">
+        <item>语文</item>
+        <item>数学</item>
+        <item>英语</item>
+        <item>政治</item>
+        <item>历史</item>
+        <item>地理</item>
+        <item>物理</item>
+        <item>化学</item>
+        <item>生物</item>
+        <item>默认</item>
+    </array>
+    <array name="course_little_icon_array">
+        <item>@drawable/list_chinese_icon</item>
+        <item>@drawable/list_math_icon</item>
+        <item>@drawable/list_english_icon</item>
+        <item>@drawable/list_polity_icon</item>
+        <item>@drawable/list_history_icon</item>
+        <item>@drawable/list_geograp_icon</item>
+        <item>@drawable/list_physics_icon</item>
+        <item>@drawable/list_chemistry_icon</item>
+        <item>@drawable/list_biont_icon</item>
+        <item>@drawable/list_default_icon</item>
+    </array>
+    <array name="course_little_icon_array_eyes">
+        <item>@drawable/list_chinese_icon_eyes</item>
+        <item>@drawable/list_math_icon_eyes</item>
+        <item>@drawable/list_english_icon_eyes</item>
+        <item>@drawable/list_polity_icon_eyes</item>
+        <item>@drawable/list_history_icon_eyes</item>
+        <item>@drawable/list_geograp_icon_eyes</item>
+        <item>@drawable/list_physics_icon_eyes</item>
+        <item>@drawable/list_chemistry_icon_eyes</item>
+        <item>@drawable/list_biont_icon_eyes</item>
+        <item>@drawable/list_default_icon_eyes</item>
+    </array>
+    <array name="device_support_forbid_hand_write">
+        <item>waltopPen</item>
+        <item>wacom_w8001</item>
+        <item>Hanvon electromagnetic pen</item>
+        <item>goodix-ts</item>
+        <item>mtk-tpd</item>
+    </array>
+    <array name="fake_data">
+        <item>扶艳玲</item>
+        <item>符诚锐</item>
+        <item>高欣雨</item>
+        <item>谷慧茹</item>
+        <item>郭家豪</item>
+        <item>郭锐鸿</item>
+    </array>
+    <array name="function">
+        <item>true</item>
+        <item>true</item>
+        <item>true</item>
+        <item>false</item>
+    </array>
+    <array name="group_0_members">
+        <item>符诚锐</item>
+        <item>高欣雨</item>
+        <item>谷慧茹</item>
+        <item>郭家豪</item>
+        <item>郭锐鸿</item>
+    </array>
+    <array name="group_1_members">
+        <item>郭若宸</item>
+        <item>扶艳玲</item>
+        <item>郭伟彬</item>
+        <item>郭鑫亮</item>
+        <item>郭植浩</item>
+    </array>
+    <array name="group_2_members">
+        <item>贺智强</item>
+        <item>雷子豪</item>
+        <item>李东升</item>
+        <item>廖佳莹</item>
+        <item>林嘉凯</item>
+    </array>
+    <array name="group_3_members">
+        <item>林森涛</item>
+        <item>刘曦晨</item>
+        <item>刘宇翔</item>
+        <item>卢莞涛</item>
+        <item>卢焕杰</item>
+    </array>
+    <array name="group_4_members">
+        <item>卢瑞琪</item>
+        <item>苏坤荣</item>
+        <item>王朝阳</item>
+        <item>王子</item>
+        <item>温梦如</item>
+    </array>
+    <array name="group_5_members">
+        <item>许兵</item>
+        <item>许梓健</item>
+        <item>严子彦</item>
+        <item>杨铭雄</item>
+        <item>杨彦松</item>
+    </array>
+    <array name="group_6_members">
+        <item>杨政勋</item>
+        <item>杨治诚</item>
+        <item>杨子宏</item>
+        <item>杨子茵</item>
+    </array>
+    <array name="group_7_members">
+        <item>姚茜</item>
+        <item>张嘉欣</item>
+        <item>周欣然</item>
+        <item>庄首亮</item>
+    </array>
+    <array name="group_8_members">
+        <item>庄雪怡</item>
+        <item>庄莹莹</item>
+        <item>庄宇涛</item>
+        <item>罗梓瑜</item>
+    </array>
+    <array name="group_fake_data">
+        <item>飞行组</item>
+        <item>奋进组</item>
+        <item>牛逼组</item>
+        <item>狗熊组</item>
+        <item>烂人组</item>
+        <item>放弃组</item>
+        <item>自娱自乐组</item>
+        <item>捣乱组</item>
+        <item>雷劈组</item>
+    </array>
+    <array name="index_titles">
+        <item>浏览器demo</item>
+        <item>全屏播放</item>
+        <item>文件选择器</item>
+    </array>
+    <array name="jazzy_effects">
+        <item>Standard</item>
+        <item>Tablet</item>
+        <item>CubeIn</item>
+        <item>CubeOut</item>
+        <item>FlipVertical</item>
+        <item>FlipHorizontal</item>
+        <item>Stack</item>
+        <item>ZoomIn</item>
+        <item>ZoomOut</item>
+        <item>RotateUp</item>
+        <item>RotateDown</item>
+        <item>Accordion</item>
+    </array>
+    <array name="lesson_note_course_background">
+        <item>@drawable/classnotes_icon_chinese</item>
+        <item>@drawable/classnotes_icon_math</item>
+        <item>@drawable/classnotes_icon_english</item>
+        <item>@drawable/classnotes_icon_politics</item>
+        <item>@drawable/classnotes_icon_history</item>
+        <item>@drawable/classnotes_icon_geography</item>
+        <item>@drawable/classnotes_icon_physics</item>
+        <item>@drawable/classnotes_icon_chemistry</item>
+        <item>@drawable/classnotes_icon_biology</item>
+        <item>@drawable/classnotes_icon_default</item>
+    </array>
+    <array name="lesson_note_course_background_eyes">
+        <item>@drawable/classnotes_icon_chinese_eyes</item>
+        <item>@drawable/classnotes_icon_math_eyes</item>
+        <item>@drawable/classnotes_icon_english_eyes</item>
+        <item>@drawable/classnotes_icon_politics_eyes</item>
+        <item>@drawable/classnotes_icon_history_eyes</item>
+        <item>@drawable/classnotes_icon_geography_eyes</item>
+        <item>@drawable/classnotes_icon_physics_eyes</item>
+        <item>@drawable/classnotes_icon_chemistry_eyes</item>
+        <item>@drawable/classnotes_icon_biology_eyes</item>
+        <item>@drawable/classnotes_icon_default_eyes</item>
+    </array>
+    <array name="modify_password_questions">
+        <item>你爸爸的姓名是什么?</item>
+        <item>你妈妈的姓名是什么?</item>
+        <item>你爸爸的电话号码是什么?</item>
+        <item>你妈妈的电话号码是什么?</item>
+        <item>你爸爸的生日是什么?</item>
+        <item>你妈妈的生日是什么?</item>
+        <item>你最喜欢的东西是什么?</item>
+        <item>你爸爸最喜欢的东西是什么?</item>
+        <item>你妈妈最喜欢的东西是什么?</item>
+        <item>自定义问题</item>
+    </array>
+    <array name="person_note_course_background">
+        <item>@drawable/notes_yuwen</item>
+        <item>@drawable/notes_shuxue</item>
+        <item>@drawable/notes_yinyu</item>
+        <item>@drawable/notes_zhengzhi</item>
+        <item>@drawable/notes_lishi</item>
+        <item>@drawable/notes_dili</item>
+        <item>@drawable/notes_wuli</item>
+        <item>@drawable/notes_huaxue</item>
+        <item>@drawable/notes_shengwu</item>
+        <item>@drawable/notes_default</item>
+    </array>
+    <array name="person_note_course_background_eyes">
+        <item>@drawable/notes_yuwen_eyes</item>
+        <item>@drawable/notes_shuxue_eyes</item>
+        <item>@drawable/notes_yinyu_eyes</item>
+        <item>@drawable/notes_zhengzhi_eyes</item>
+        <item>@drawable/notes_lishi_eyes</item>
+        <item>@drawable/notes_dili_eyes</item>
+        <item>@drawable/notes_wuli_eyes</item>
+        <item>@drawable/notes_huaxue_eyes</item>
+        <item>@drawable/notes_shengwu_eyes</item>
+        <item>@drawable/notes_default_eyes</item>
+    </array>
+    <array name="proxy">
+        <item>墨痕</item>
+        <item>智恒</item>
+        <item>共升</item>
+        <item>墨痕加智恒</item>
+        <item>墨痕加共升</item>
+        <item>墨痕加共升双logo</item>
+        <item>无</item>
+    </array>
+    <array name="reduce_score_list">
+        <item>上课开小差</item>
+        <item>上课讲话</item>
+        <item>作业糟糕</item>
+        <item>欺负同学</item>
+        <item>不按时完成作业</item>
+        <item>不听老师指挥</item>
+    </array>
+    <array name="student_account_list">
+        <item>s001</item>
+        <item>s002</item>
+        <item>s003</item>
+        <item>s004</item>
+        <item>s005</item>
+        <item>s006</item>
+        <item>s007</item>
+        <item>s008</item>
+        <item>s009</item>
+        <item>s010</item>
+        <item>s011</item>
+        <item>s012</item>
+        <item>s013</item>
+        <item>s014</item>
+        <item>s015</item>
+        <item>s016</item>
+        <item>s017</item>
+        <item>s018</item>
+        <item>s019</item>
+        <item>s020</item>
+        <item>s021</item>
+        <item>s022</item>
+        <item>s023</item>
+        <item>s024</item>
+        <item>s025</item>
+        <item>s026</item>
+        <item>s027</item>
+        <item>s028</item>
+        <item>s029</item>
+        <item>s030</item>
+        <item>s031</item>
+        <item>s032</item>
+        <item>s033</item>
+        <item>s034</item>
+        <item>s035</item>
+        <item>s036</item>
+        <item>s037</item>
+        <item>s038</item>
+        <item>s039</item>
+        <item>s040</item>
+        <item>s041</item>
+        <item>s042</item>
+    </array>
+    <array name="student_list">
+        <item>符诚锐</item>
+        <item>高欣雨</item>
+        <item>谷慧茹</item>
+        <item>郭家豪</item>
+        <item>郭锐鸿</item>
+        <item>郭若宸</item>
+        <item>扶艳玲</item>
+        <item>郭伟彬</item>
+        <item>郭鑫亮</item>
+        <item>郭植浩</item>
+        <item>贺智强</item>
+        <item>雷子豪</item>
+        <item>李东升</item>
+        <item>廖佳莹</item>
+        <item>林嘉凯</item>
+        <item>林森涛</item>
+        <item>刘曦晨</item>
+        <item>刘宇翔</item>
+        <item>卢莞涛</item>
+        <item>卢焕杰</item>
+        <item>卢瑞琪</item>
+        <item>苏坤荣</item>
+        <item>王朝阳</item>
+        <item>王子</item>
+        <item>温梦如</item>
+        <item>许兵</item>
+        <item>许梓健</item>
+        <item>严子彦</item>
+        <item>杨铭雄</item>
+        <item>杨彦松</item>
+        <item>杨政勋</item>
+        <item>杨治诚</item>
+        <item>杨子宏</item>
+        <item>杨子茵</item>
+        <item>姚茜</item>
+        <item>张嘉欣</item>
+        <item>周欣然</item>
+        <item>庄首亮</item>
+        <item>庄雪怡</item>
+        <item>庄莹莹</item>
+        <item>庄宇涛</item>
+        <item>罗梓瑜</item>
+    </array>
+    <array name="support_devices">
+        <item>waltopPen</item>
+        <item>wacom_w8001</item>
+        <item>Hanvon electromagnetic pen</item>
+        <item>wacom_i2c</item>
+    </array>
+    <array name="vote_list_item_icon_color">
+        <item>@drawable/vote_item_icon_background_1</item>
+        <item>@drawable/vote_item_icon_background_2</item>
+        <item>@drawable/vote_item_icon_background_3</item>
+        <item>@drawable/vote_item_icon_background_4</item>
+        <item>@drawable/vote_item_icon_background_5</item>
+        <item>@drawable/vote_item_icon_background_6</item>
+        <item>@drawable/vote_item_icon_background_7</item>
+        <item>@drawable/vote_item_icon_background_8</item>
+    </array>
+</resources>

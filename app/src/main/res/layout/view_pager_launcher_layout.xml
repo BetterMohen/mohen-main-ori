@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlLauncherMainBackground"
+    android:background="@mipmap/launcher_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/launcher_tips_ll"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/launcher_tips_height"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"/>
+    <com.mohen.edu.main.nine.JazzyViewPager
+        android:id="@+id/jazzy_pager"
+        android:background="@color/transparent"
+        android:paddingLeft="@dimen/launcher_main_padding_left_right"
+        android:paddingRight="@dimen/launcher_main_padding_left_right"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/launcher_tips_ll"/>
+</RelativeLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="148dp"
+    android:layout_height="148dp">
+    <RelativeLayout
+        android:id="@+id/rlAll"
+        android:background="@drawable/set_item_background_1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <TextView
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#6d7479"
+            android:gravity="center"
+            android:id="@+id/tvName"
+            android:layout_width="148dp"
+            android:layout_height="148dp"
+            android:layout_centerInParent="true"/>
+    </RelativeLayout>
+</RelativeLayout>

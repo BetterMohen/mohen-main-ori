@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rlPhotoBackground"
+    android:background="@drawable/photo_item_background"
+    android:layout_width="@dimen/submit_photo_gridview_width"
+    android:layout_height="@dimen/submit_photo_gridview_height">
+    <ImageView
+        android:id="@+id/ivPhotoItem"
+        android:layout_width="@dimen/submit_photo_gridview_item_width"
+        android:layout_height="@dimen/submit_photo_gridview_item_height"
+        android:layout_marginLeft="@dimen/submit_photo_item_margin_left"
+        android:layout_marginTop="@dimen/submit_photo_item_margin_top"
+        android:layout_marginRight="@dimen/submit_photo_item_margin_right"
+        android:layout_marginBottom="@dimen/submit_photo_item_margin_bottom"
+        android:scaleType="fitXY"/>
+    <ImageView
+        android:id="@+id/ivSyncSign"
+        android:visibility="gone"
+        android:layout_width="@dimen/submit_photo_sync_sign_size"
+        android:layout_height="@dimen/submit_photo_sync_sign_size"
+        android:layout_marginLeft="@dimen/submit_photo_item_margin_right"
+        android:src="@drawable/photo_sync_sign"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"/>
+    <CheckBox
+        android:id="@+id/ckCheckSign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/submit_photo_item_check_margin_top"
+        android:layout_marginRight="@dimen/submit_photo_item_check_margin_right"
+        android:button="@drawable/photo_checkbox_seletor"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentRight="true"/>
+</RelativeLayout>

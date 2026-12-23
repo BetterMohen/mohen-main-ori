@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/iv_suspend_button"
+    android:layout_width="@dimen/suspend_button_size"
+    android:layout_height="@dimen/suspend_button_size"
+    android:src="@drawable/suspend_icon_disconnected"
+    android:contentDescription="@string/main_suspend_button_direction"/>

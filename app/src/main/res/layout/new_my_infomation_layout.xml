@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/llMyInformationLayoutAll"
+    android:background="#d5e3ef"
+    android:paddingLeft="@dimen/myinfo_layout_margin_left"
+    android:paddingTop="@dimen/myinfo_layout_margin_top"
+    android:paddingRight="@dimen/myinfo_layout_margin_right"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_gravity="right"
+        android:id="@+id/launcher_exit_tv"
+        android:layout_width="@dimen/myinfo_shutdown_icon_size"
+        android:layout_height="@dimen/myinfo_shutdown_icon_size"
+        android:src="@drawable/icon_shutdown_person"/>
+    <View
+        android:background="#b2c2cc"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/myinfo_first_line_margin_top"/>
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_focused="true"
+        android:drawable="@drawable/new_suspend_menu_capture_sel_win8"/>
+    <item
+        android:state_selected="true"
+        android:drawable="@drawable/new_suspend_menu_capture_sel_win8"/>
+    <item
+        android:state_pressed="true"
+        android:drawable="@drawable/new_suspend_menu_capture_sel_win8"/>
+    <item android:drawable="@drawable/new_suspend_menu_capture_nor_win8"/>
+</selector>

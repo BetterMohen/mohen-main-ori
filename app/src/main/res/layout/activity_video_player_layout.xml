@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/ivVideoAllBackground"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/video_all_background"
+        android:layout_centerInParent="true"/>
+    <com.mohen.edu.main.view.CustomVideoView
+        android:id="@+id/cvvPlayer"
+        android:background="@drawable/video_player_background"
+        android:layout_width="@dimen/mohen_micro_video_player_width"
+        android:layout_height="@dimen/mohen_micro_video_player_height"
+        android:layout_centerInParent="true"/>
+</RelativeLayout>

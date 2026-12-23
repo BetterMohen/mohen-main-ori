@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bottom_titile_text_size">12sp</dimen>
+    <dimen name="choice_item_size">60dp</dimen>
+    <dimen name="latter_size_eight">18sp</dimen>
+    <dimen name="latter_size_five">22sp</dimen>
+    <dimen name="latter_size_four">21sp</dimen>
+    <dimen name="latter_size_nine">22sp</dimen>
+    <dimen name="latter_size_one">25sp</dimen>
+    <dimen name="latter_size_seven">16sp</dimen>
+    <dimen name="latter_size_six">14sp</dimen>
+    <dimen name="latter_size_ten">26dp</dimen>
+    <dimen name="latter_size_three">24sp</dimen>
+    <dimen name="latter_size_two">20sp</dimen>
+</resources>

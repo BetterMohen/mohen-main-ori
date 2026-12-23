@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="login_launcher_name_margin_top">13dp</dimen>
+    <dimen name="login_launcher_photo_margin_top">30dp</dimen>
+    <dimen name="login_launcher_tv_class_margin_top">3dp</dimen>
+    <dimen name="login_launcher_tv_name_margin_top">1dp</dimen>
+    <dimen name="login_range_switch_margin_top">13dp</dimen>
+    <dimen name="login_status_margin_top">13dp</dimen>
+    <dimen name="myinfo_function_layout_margin_top">16dp</dimen>
+    <dimen name="myinfo_function_new_layout_margin_left">340dp</dimen>
+    <dimen name="myinfo_person_photo_area_margin_bottom">20dp</dimen>
+    <dimen name="myinfo_shutdown_icon_margin_left">987dp</dimen>
+    <dimen name="new_login_info_layout_margin_left">235dp</dimen>
+    <dimen name="new_login_info_layout_margin_top">91dp</dimen>
+    <dimen name="page_login_range_background_radius">15dp</dimen>
+    <dimen name="page_login_range_stroke_width">5dp</dimen>
+</resources>
